@@ -1,0 +1,50 @@
+# Local config and credentials: never commit
+config.toml
+.env
+cookies/
+*.cookie.json
+conf.py
+
+# Episode data (characters, audio, generated media are yours, not the repo's)
+projects/
+episodes/
+characters/
+voices/
+reference_audio/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.webp
+!docs/assets/*.png
+!docs/assets/**/*.png
+!docs/assets/**/*.jpg
+!docs/assets/**/*.gif
+
+# Engine
+engine/node_modules/
+engine/public/
+engine/out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Logs / scratch
+logs/
+tmp/
+*.log
+
+# Overwritten with real episode data on every render
+engine/src/timelineData.json
+
+# Local agent / editor settings
+.claude/

@@ -1,0 +1,32 @@
+# Copy to config.toml (git-ignored) and edit. Every key can also be set by the
+# environment variable shown next to it; the environment wins.
+
+[gflow]
+# Google Flow profiles created with `gflow auth login --profile <name>`.
+# Shots are spread round-robin across them.             env: FLOWREEL_GFLOW_PROFILES (comma-separated)
+profiles = ["main"]
+image_model = "nano2"
+video_model = "veo-lite"
+# Hard ceiling passed to `gflow video --max-credits`.     env: FLOWREEL_MAX_CREDITS
+max_credits = 30
+
+[music]
+# flowmusic-cli (https://github.com/JvanLeeuwen4/flowmusic-cli), Google Flow Music.
+#                                                       env: FLOWREEL_FMUSIC_CLI
+cli = "fmusic"
+# fmusic --profile; empty means its default account.
+profile = ""
+model = "Lyria 3.5"
+
+[voicestudio]
+# Path to the VoiceStudio CLI (https://github.com/debpalash/VoiceStudio).
+#                                                       env: FLOWREEL_VOICESTUDIO_CLI
+cli = "voicestudio"
+engine = "voxcpm2"
+language = "zh"
+
+[publish]
+# Directory of your social-auto-upload checkout (https://github.com/dreammis/social-auto-upload).
+#                                                       env: FLOWREEL_SAU_DIR
+sau_dir = ""
+douyin_account = "main"

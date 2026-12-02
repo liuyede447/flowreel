@@ -1,0 +1,102 @@
+{
+  "project": "Example Episode",
+  "brand": "Your Brand",
+  "title_main": "Example Song",
+  "title_sub": "flowreel demo",
+  "progress_label": "Your Brand",
+  "finale_header": "Great job!",
+  "audio_master": "input/music/song.wav",
+  "audio_filename": "song.wav",
+  "duration_sec": 12.0,
+  "fps": 30,
+  "total_frames": 360,
+  "width": 1920,
+  "height": 1080,
+  "bpm": 120.0,
+  "beat_times": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0,
+    10.5,
+    11.0,
+    11.5
+  ],
+  "segments": [
+    {
+      "id": "00_Intro",
+      "type": "intro_overture",
+      "start": 0.0,
+      "end": 4.0,
+      "video": "00_Intro.mp4",
+      "lyric": "Hello!",
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": "Hello, hello!"
+        }
+      ]
+    },
+    {
+      "id": "01_Apple",
+      "type": "item",
+      "badge_primary": "1",
+      "word": "Apple",
+      "zh_hint": "苹果",
+      "start": 4.0,
+      "end": 8.0,
+      "video": "01_Apple.mp4",
+      "lyric": "One red apple!"
+    },
+    {
+      "id": "02_Finale",
+      "type": "finale",
+      "start": 8.0,
+      "end": 12.0,
+      "video": "02_Finale.mp4",
+      "lyric": "Bye bye!",
+      "subtitles": [
+        {
+          "start": 8.0,
+          "end": 12.0,
+          "text": "See you next time!"
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Hello, hello!"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "One red apple!"
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "See you next time!"
+    }
+  ]
+}

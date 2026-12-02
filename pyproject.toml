@@ -1,0 +1,25 @@
+[project]
+name = "flowreel"
+version = "0.1.0"
+description = "Resumable AI video production on top of gflow-cli: per-shot state, single-shot redo, character refs, automatic QA."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10",
+    "numpy>=1.26",
+    "opencv-python>=4.9",
+]
+
+[project.optional-dependencies]
+audio = ["faster-whisper>=1.0", "librosa>=0.10"]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["flowreel"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

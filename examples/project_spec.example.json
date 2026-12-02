@@ -1,0 +1,20 @@
+{
+  "project": "Example Episode",
+  "slug": "Example",
+  "scenes": [
+    {
+      "id": "00_Intro",
+      "refs": [
+        "characters/hero_ref.jpg"
+      ],
+      "image_prompt": "the same cartoon hero from the reference waving in a sunny park, strictly no text, no letters, no watermark",
+      "video_prompt": "hero waves and smiles, gentle camera push-in"
+    },
+    {
+      "id": "01_Apple",
+      "refs": [],
+      "image_prompt": "a shiny red apple bouncing on grass, strictly no text",
+      "video_prompt": "apple bounces three times, sparkles"
+    }
+  ]
+}
